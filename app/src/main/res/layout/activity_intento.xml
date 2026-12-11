@@ -63,7 +63,7 @@
 
                 <Button
                     android:id="@+id/buttonAnterior"
-                    android:layout_width="20dp"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:backgroundTint="#4C3535"
@@ -71,7 +71,7 @@
 
                 <Button
                     android:id="@+id/buttonSiguiente"
-                    android:layout_width="25dp"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:backgroundTint="#464C35"
