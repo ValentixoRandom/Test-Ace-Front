@@ -1,4 +1,4 @@
-<resources>
+ <resources>
     <string name="app_name">Test Ace Movil</string>
 
     <string-array name="categorias_array">
@@ -28,7 +28,7 @@
     <string name="hint_password">Contraseña</string>
     <string name="hint_confirm_password">Confirmar contraseña</string>
     <string name="title_crear_cuenta">Crear cuenta</string>
-    <string name="btn_registrarme">Registrarme</string>
+    <string name="btn_registrarme">REGISTRARME</string>
     <string name="title_activity_home">HomeActivity</string>
     <string name="navigation_drawer_open">Open navigation drawer</string>
     <string name="navigation_drawer_close">Close navigation drawer</string>

@@ -148,7 +148,7 @@
         android:layout_marginTop="24dp"
         android:backgroundTint="@color/verde_claro"
         android:text="@string/btn_registrarme"
-        android:textColor="@color/rosa_claro"
+        android:textColor="@color/white"
         app:cornerRadius="12dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
