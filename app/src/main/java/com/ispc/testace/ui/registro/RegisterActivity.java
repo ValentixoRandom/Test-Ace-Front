@@ -56,6 +56,7 @@ public class RegisterActivity extends AppCompatActivity {
         tilEmail = findViewById(R.id.tilEmail);
         tilPassword = findViewById(R.id.tilPassword);
         tilConfirmarPassword = findViewById(R.id.tilConfirmarPassword);
+        btnRegistrarse.setOnClickListener(v -> intentarRegistro());
 
         TextView tvIrALogin = findViewById(R.id.tvIrALogin);
         tvIrALogin.setOnClickListener(v -> {
