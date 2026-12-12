@@ -10,13 +10,19 @@ import static androidx.test.espresso.matcher.ViewMatchers.withId;
 
 import com.ispc.testace.R;
 
+/**
+ * Screen Object de la pantalla de Login.
+ * Encapsula los ids y las acciones, para que los tests se lean como pasos de negocio.
+ */
 public class LoginScreen {
     // Recursos privados
     private final int etUsuario = R.id.etUsuario;
     private final int etPassword = R.id.etPassword;
     private final int btnLogin = R.id.btnLogin;
+    private final int btnOmitir = R.id.btnOmitirLogin;
+    private final int tvIrARegistro = R.id.tvIrARegistro;
 
-    // Métodos para el test
+    // ---- Acciones ya existentes ----
     public LoginScreen escribirEmail(String email) {
         onView(withId(etUsuario)).perform(typeText(email), closeSoftKeyboard());
         return this;
@@ -36,6 +42,17 @@ public class LoginScreen {
         onView(withId(etUsuario)).check(matches(isDisplayed()));
         onView(withId(etPassword)).check(matches(isDisplayed()));
         onView(withId(btnLogin)).check(matches(isDisplayed()));
+        return this;
+    }
+
+    // ---- Acciones nuevas ----
+    public LoginScreen hacerClickOmitir() {
+        onView(withId(btnOmitir)).perform(click());
+        return this;
+    }
+
+    public LoginScreen hacerClickIrARegistro() {
+        onView(withId(tvIrARegistro)).perform(click());
         return this;
     }
 }
