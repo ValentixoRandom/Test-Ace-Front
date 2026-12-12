@@ -4,24 +4,23 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="horizontal"
-    android:padding="8dp">
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
 
     <androidx.cardview.widget.CardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_margin="4dp"
         app:cardCornerRadius="12dp"
         app:cardElevation="4dp">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="@color/rosa"
+            android:background="@color/beige_claro"
             android:gravity="center"
             android:orientation="horizontal"
             android:padding="16dp">
 
-            <!-- Imagen de la opción -->
             <ImageView
                 android:id="@+id/imageViewOpcion"
                 android:layout_width="60dp"
@@ -29,7 +28,6 @@
                 android:scaleType="centerCrop"
                 android:visibility="gone" />
 
-            <!-- Texto de la opción -->
             <TextView
                 android:id="@+id/textViewOpcion"
                 android:layout_width="0dp"
@@ -40,20 +38,19 @@
                 android:textColor="@color/verde_oscuro"
                 android:textSize="16sp" />
 
-            <!-- RadioButton -->
-            <!-- RadioButton para respuesta única -->
+            <!-- Respuesta única -->
             <RadioButton
                 android:id="@+id/radioButtonOpcion"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:buttonTint="#141C10" />
+                android:buttonTint="@color/verde_claro" />
 
-            <!-- CheckBox para selección múltiple -->
+            <!-- Selección múltiple -->
             <CheckBox
                 android:id="@+id/checkBoxOpcion"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:buttonTint="#141C10"
+                android:buttonTint="@color/verde_claro"
                 android:visibility="gone" />
         </LinearLayout>
     </androidx.cardview.widget.CardView>

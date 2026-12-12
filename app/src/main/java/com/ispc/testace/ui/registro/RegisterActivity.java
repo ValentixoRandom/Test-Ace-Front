@@ -57,9 +57,7 @@ public class RegisterActivity extends AppCompatActivity {
         tilPassword = findViewById(R.id.tilPassword);
         tilConfirmarPassword = findViewById(R.id.tilConfirmarPassword);
 
-        btnRegistrarse.setOnClickListener(v -> intentarRegistro());
         TextView tvIrALogin = findViewById(R.id.tvIrALogin);
-        tvIrALogin.setPaintFlags(tvIrALogin.getPaintFlags() | android.graphics.Paint.UNDERLINE_TEXT_FLAG);
         tvIrALogin.setOnClickListener(v -> {
             startActivity(new Intent(RegisterActivity.this, LoginActivity.class));
             finish();
