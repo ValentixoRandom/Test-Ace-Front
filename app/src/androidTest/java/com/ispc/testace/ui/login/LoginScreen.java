@@ -4,6 +4,7 @@ import static androidx.test.espresso.Espresso.onView;
 import static androidx.test.espresso.action.ViewActions.click;
 import static androidx.test.espresso.action.ViewActions.closeSoftKeyboard;
 import static androidx.test.espresso.action.ViewActions.typeText;
+import static androidx.test.espresso.action.ViewActions.scrollTo;
 import static androidx.test.espresso.assertion.ViewAssertions.matches;
 import static androidx.test.espresso.matcher.ViewMatchers.isDisplayed;
 import static androidx.test.espresso.matcher.ViewMatchers.withId;
@@ -47,7 +48,7 @@ public class LoginScreen {
 
     // ---- Acciones nuevas ----
     public LoginScreen hacerClickOmitir() {
-        onView(withId(btnOmitir)).perform(click());
+        onView(withId(btnOmitir)).perform(scrollTo(), click());
         return this;
     }
 
