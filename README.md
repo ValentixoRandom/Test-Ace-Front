@@ -6,12 +6,12 @@ Se le permite a los usuarios resolver evaluaciones en un entorno dinámico, obte
 Estudiantes y personas en proceso de aprendizaje autodidacta
 
 ## Estado del proyecto
-La app móvil está conectada a un backend propio (API REST) y a una base de datos MySQL: el registro, el inicio de sesión, el catálogo, los intentos de examen, el perfil y el panel de administración trabajan con datos reales. Para ejecutarla necesitás tener el backend levantado (ver Cómo ejecutar el proyecto).
+La app móvil está conectada a un backend propio (API REST) y a una base de datos SQLite, el mismo se encuentra deployado en pythonanywhere: el registro, el inicio de sesión, el catálogo, los intentos de examen, el perfil y el panel de administración trabajan con datos reales.
 
 ## Tecnologías utilizadas: 
 ### App móvil (Front): Java, Android SDK, XML (layouts), Material Design 3, ViewBinding, Gradle
 ### Back: 	Django y Django REST Framework, autenticación con JWT. Repositorio: simulador-examenes
-### BD: MySQL
+### BD: SQLite
 
 ## Funcionalidades
 
@@ -22,7 +22,6 @@ La app móvil está conectada a un backend propio (API REST) y a una base de dat
 - Pantalla de catálogo de exámenes / poder buscar y filtrar exámenes (por categoría, nivel y creador)
 - Vista previa para exámenes
 - Pantalla de intento de examen
-- Pantalla de resultado de examen
 - Pantalla de perfil (ver, editar y eliminar la cuenta). Si el usuario es profesor, se muestra un gorrito junto a su nombre
 - Pantalla donde ver tus exámenes realizados recientes (pestaña del perfil)
 - Pantalla de exámenes creados por el usuario (ver, editar y eliminar los propios)
@@ -31,9 +30,10 @@ La app móvil está conectada a un backend propio (API REST) y a una base de dat
 - Pantalla de contacto
 
 ## Roles / Permisos
-#### Estudiante -	Registrarse, rendir exámenes, ver y editar su perfil, ver sus exámenes recientes y gestionar sus exámenes creados
-#### Profesor -	Lo mismo que el estudiante; en su perfil se lo identifica con un gorrito
-#### Administrador	- Todo lo anterior y acceso al panel de administración
+#### Visitante - Es un usuario no registrado, el mismo puede ver y realizar los exámenes y en caso que así lo desee puede registrarse/iniciar sección 
+#### Estudiante -	Lo mismo que visitante pero los exámenes que este realicé quedaran en un historial que puede acceder desde su perfil, además de ver y editar el perfil, puede crear exámenes y gestionar sus exámenes creados
+#### Profesor -	Lo mismo que el estudiante; en su perfil se lo identifica con un gorrito y los exámenes creados por el mismo también portan dicho logo
+#### Administrador	- Todo lo anterior y acceso al panel de administración, en donde puede ver y gestionar usuarios y parcialmente exámenes
 
 ##
-### **[Documentación](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/wiki)**
+### **[Documentación](https://github.com/ValentixoRandom/Test-Ace-Front/wiki)**

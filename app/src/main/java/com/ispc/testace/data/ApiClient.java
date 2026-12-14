@@ -19,7 +19,6 @@ public class ApiClient {
             String baseUrl = "https://pvsl1.pythonanywhere.com/api/"; // Endpoint para los dispositivo físico
 
 
-
             HttpLoggingInterceptor logging = new HttpLoggingInterceptor();
             logging.setLevel(HttpLoggingInterceptor.Level.BASIC);
 
