@@ -37,3 +37,14 @@ La app móvil está conectada a un backend propio (API REST) y a una base de dat
 
 ##
 ### **[Documentación](https://github.com/ValentixoRandom/Test-Ace-Front/wiki)**
+##
+
+# Instalación
+1. Descarga el APK en tu celular Android.
+2. Permite "Instalar apps de orígenes desconocidos" cuando el sistema lo pida.
+3. Abre el archivo e instala.
+
+### **[Release](https://github.com/ValentixoRandom/Test-Ace-Front/releases/latest)**
+
+## Requisitos
+- Conexión a internet (la app usa el backend desplegado en PythonAnywhere)
